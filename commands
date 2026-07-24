@@ -1,0 +1,4 @@
+# make encrypted ssd faster by enabling trim, assumes crypt device is called cryptlvm
+
+sudo cryptsetup --allow-discards --persistent refresh cryptlvm
+sudo systemctl enable --now fstrim.timer
