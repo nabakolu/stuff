@@ -90,6 +90,7 @@ wireplumber
 wmctrl
 xclip
 xdg-utils
+xdg-desktop-portal-gtk
 xdotool
 xorg
 xorg-xinit
