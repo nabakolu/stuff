@@ -48,4 +48,5 @@ oomox-archdroid-icons-cli /opt/oomox/scripted_colors/xresources/xresources2 -o x
 zathura
 wal -R
 pgrep qutebrowser && qutebrowser ":config-source ~/.config/qutebrowser/qutewal.py"
+pywalfox update
 notify-send "themeing finished"
