@@ -64,7 +64,6 @@ pipewire-pulse
 pulsemixer
 python-adblock
 python-pyqt5
-python-pywal
 python-pywalfox
 python-readability-lxml
 qutebrowser
