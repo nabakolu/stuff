@@ -47,6 +47,6 @@ oomox-cli /opt/oomox/scripted_colors/xresources/xresources-reverse -o oomox-xres
 oomox-archdroid-icons-cli /opt/oomox/scripted_colors/xresources/xresources2 -o xresources-icons
 zathura
 wal -R
-pgrep qutebrowser && qutebrowser ":config-source ~/.config/qutebrowser/qutewal.py"
+pgrep qutebrowser && qutebrowser ":config-source ~/.config/qutebrowser/include/04_qutewal.py"
 pywalfox update
 notify-send "themeing finished"
