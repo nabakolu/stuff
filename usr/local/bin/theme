@@ -43,6 +43,8 @@ CONF
 awesome-client command 'awesome.restart()'
 pidof st | xargs kill -s USR1
 cp ~/.cache/wal/colors-discord.css ~/.config/vesktop/themes/colors-discord.css
+mkdir -p ~/.config/Vieb/colors
+cp ~/.cache/wal/colors-vieb.css ~/.config/Vieb/colors/colors-vieb.css
 oomox-cli /opt/oomox/scripted_colors/xresources/xresources-reverse -o oomox-xresources-reverse -t ~/.themes
 oomox-archdroid-icons-cli /opt/oomox/scripted_colors/xresources/xresources2 -o xresources-icons
 zathura
