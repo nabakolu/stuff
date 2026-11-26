@@ -23,5 +23,5 @@ $Line"
 done
 
 Choice=$(echo "$Streamers" | dmenu)
-[ "$Choice" = "abort" ] || [ "$Choice" = "" ] || mpv "https://twitch.tv/${Choice}"
+[ "$Choice" = "abort" ] || [ "$Choice" = "" ] || yt-dlp "https://twitch.tv/${Choice}" -o - | mpv -
 
