@@ -1,0 +1,6 @@
+include "%L"
+
+<dead_acute> <odiaeresis> : "ő" U0151
+<dead_acute> <Odiaeresis> : "Ő" U0150
+<dead_acute> <udiaeresis> : "ű" U0171
+<dead_acute> <Udiaeresis> : "Ű" U0170
